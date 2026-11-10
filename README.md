@@ -6,6 +6,18 @@ built from six 2N3904 / 2N3906 transistors on a 100 x 100 mm board whose silkscr
 scope probe on, three DIP switches select the variants the book walks through, and
 the inputs, output and power come in on BNCs and screw terminals.
 
+![A rev A board from JLCPCB, powered from ±15 V, both rail LEDs lit](docs/images/photos/board-top.jpg)
+
+<table>
+<tr>
+<td width="50%"><img src="docs/images/photos/running.jpg" alt="The board amplifying a 1 kHz sine, output on the scope"></td>
+<td width="50%"><img src="docs/images/photos/bench.jpg" alt="The board on a lab bench with a function generator, triple supply and scope"></td>
+</tr>
+</table>
+
+*Rev A as assembled by JLCPCB, on the bench on November 10, 2026: ±15 V from a
+triple supply, driven at 1 kHz from a function generator, with a scope on the BNCs.*
+
 > "I want you to build a relatively inexpensive educational Op-Amp PCB out of discrete
 > transistors that I'll order from JLCPCB using only components that they have
 > available and in stock ... The silkscreen should look exactly like the schematic ...
@@ -13,13 +25,15 @@ the inputs, output and power come in on BNCs and screw terminals.
 > students in their first electronics lab class after having done most of chapter 4
 > in Learning the Art of Electronics."
 
-![The board](docs/images/opamp-render-iso.png)
-
 **Only prompts.** The whole project came from [a conversation with Claude](CLAUDE_CODE_CHAT.md):
 the schematic, the board, the simulation, the fab files and these documents are all
 written by the Python under `scripts/` and `sim/`, and nothing was drawn by hand.
 
-![Front, flat](docs/images/opamp-top.png)
+The KiCad renders the boards were ordered from, for comparison with the photos:
+
+![3D render of the board](docs/images/opamp-render-iso.png)
+
+![The front of the board, flat](docs/images/opamp-top.png)
 
 ## What it is
 
