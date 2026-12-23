@@ -109,16 +109,12 @@ scripts/check_*.py     the netlist, the schematic sheet and the fab package
 sim/opamp_sim.py       ngspice: operating point, loop gain, step response, swing, null
 out/opamp/             gerbers, BOM, CPL (native and JLCPCB), prints, PLACEMENT_CHECKS
 docs/                  MANUFACTURING, HANDBOOK, DESIGN_NOTES, images
-BRINGUP.md, bringup/   the bring-up of rev A: visit cards, the steps that drive the bench
-                       instruments, a simulated bench to rehearse them on, REVB.md
 ```
 
 ## More
 
 * [docs/DESIGN_NOTES.md](docs/DESIGN_NOTES.md): every departure from the book and why,
   the simulation numbers, the risks for a first board and the rev B list.
-* [BRINGUP.md](BRINGUP.md): how rev A is brought up and measured with the bench instruments
-  driven from a computer, in short visits; [bringup/REVB.md](bringup/REVB.md) is what it finds.
 * [CLAUDE_CODE_CHAT.md](CLAUDE_CODE_CHAT.md): the conversation that produced it.
 
 The documents and code here cite `CLAUDE_PCB.md` by section number. That file is now
